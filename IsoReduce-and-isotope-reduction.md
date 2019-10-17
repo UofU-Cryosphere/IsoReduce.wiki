@@ -1,5 +1,6 @@
 This wiki explains the basic theory behind the reduction of raw Picarro isotope data in the IsoReduce software. 
 It further provides the documentation and best practices for how to operate and use the software in your research.
+Note that the equations in this wiki are rendered using the [Code Cogs](https://codecogs.com/latex/eqneditor.php) website.
 
 ## Principle of isotope reduction
 
@@ -19,7 +20,7 @@ This assumes that the current injection's measured value ![\delta_i](https://lat
 
 ![\delta_i = \frac{1}{\mathcal{F_N}} \left( \delta_T + \sum_{k=1}^n r^k \delta_{i-k} \right)](https://latex.codecogs.com/gif.latex?\delta_i&space;=&space;\frac{1}{\mathcal{F_N}}&space;\left(&space;\delta_T&space;&plus;&space;\sum_{k=1}^n&space;r^k&space;\delta_{i-k}&space;\right))
 
-where r is the decay rate of the memory effect, k is the number of components in the mixing model, and ![\mathcal{F_N}\(https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cmathcal%7BF_N%7D) is a normalizing factor based on the number of injections
+where r is the decay rate of the memory effect, k is the number of components in the mixing model, and ![\mathcal{F_N}](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cmathcal%7BF_N%7D) is a normalizing factor based on the number of injections
 
 ![\mathcal{F_N} = \sum_{k=0}^n r^k](https://latex.codecogs.com/gif.latex?%5Cmathcal%7BF_N%7D%20%3D%20%5Csum_%7Bk%3D0%7D%5En%20r%5Ek)
 
