@@ -50,6 +50,8 @@ We therefore use the measured values of our known isotope standards to *standard
 
 This is a test
 
-![f2]
+![](https://latex.codecogs.com/gif.latex?\beta&space;&plus;&space;\epsilon&space;&plus;&space;\frac{1}{\sigma})
 
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
+![\delta_T = \delta_i \sum_{k=0}^n r^k - \sum_{k=1}^n \delta_{i-k}](https://latex.codecogs.com/gif.latex?%5Cdelta_T%20%3D%20%5Cdelta_i%20%5Csum_%7Bk%3D0%7D%5En%20r%5Ek%20-%20%5Csum_%7Bk%3D1%7D%5En%20%5Cdelta_%7Bi-k%7D)
+
+![](https://latex.codecogs.com/gif.latex?%5Cdelta_T%20%3D%20%5Cdelta_i%20%5Csum_%7Bk%3D0%7D%5En%20r%5Ek%20-%20%5Csum_%7Bk%3D1%7D%5En%20%5Cdelta_%7Bi-k%7D.png)
