@@ -47,3 +47,9 @@ We then remove the time-interpolated drift effect from all sample injections.
 In most cases, a measurement bias is introduced in isotope value estimates, where the measured values systemically differ from the true values.
 This is true even when the measurements are sufficiently precise and properly corrected for memory effects and drift effects.
 We therefore use the measured values of our known isotope standards to *standardize* the measured values of isotope samples to their true values, relative to the standards used.
+
+This is a test
+
+![f2]
+
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
